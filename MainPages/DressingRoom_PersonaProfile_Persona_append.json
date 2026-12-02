@@ -390,8 +390,8 @@
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SnowGolemCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SnowGolemCape.png?width=800&height=450"
+        "url": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/277cb906-28a6-43f6-ab64-f2739a5d4f0d/snow_golem_Thumbnail_0.png",
+        "urlWithResolution": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/277cb906-28a6-43f6-ab64-f2739a5d4f0d/snow_golem_Thumbnail_0.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -408,11 +408,11 @@
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "0ad8578c-f308-4ca0-863d-e47ed418f7af",
+          "uuid": "0b739d24-eb36-4d54-b926-6ddefde7c7fa",
           "version": "1.0.0"
         }
       ],
-      "startDate": "2026-11-16T01:02:26Z",
+      "startDate": "2026-11-30T12:00:32Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
           "linksTo": "DressingRoom_Capes",
